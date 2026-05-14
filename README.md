@@ -38,6 +38,16 @@ enterprise-rag/
 
 ## Quick Start
 
+### 0. GitHub Setup (Optional)
+If you want to host this on GitHub:
+
+1. Create a new public repository at https://github.com/deepa-arch/enterprise-rag
+2. Push the code:
+   ```bash
+   git remote add origin https://github.com/deepa-arch/enterprise-rag.git
+   git push -u origin master
+   ```
+
 ### 1. Prerequisites
 - Python 3.11+
 - An Anthropic API key ([get one here](https://console.anthropic.com))
