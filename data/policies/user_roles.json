@@ -1,0 +1,50 @@
+{
+  "users": {
+    "alice.johnson@acme.com": {
+      "name": "Alice Johnson",
+      "roles": [
+        "executive",
+        "finance_team"
+      ],
+      "department": "Finance"
+    },
+    "bob.chen@acme.com": {
+      "name": "Bob Chen",
+      "roles": [
+        "engineering",
+        "it_ops"
+      ],
+      "department": "Engineering"
+    },
+    "carol.white@acme.com": {
+      "name": "Carol White",
+      "roles": [
+        "hr_admin",
+        "hr_viewer"
+      ],
+      "department": "HR"
+    },
+    "david.kim@acme.com": {
+      "name": "David Kim",
+      "roles": [
+        "security_team",
+        "auditor"
+      ],
+      "department": "Security"
+    },
+    "eve.martinez@acme.com": {
+      "name": "Eve Martinez",
+      "roles": [
+        "product_team"
+      ],
+      "department": "Product"
+    },
+    "demo.user@acme.com": {
+      "name": "Demo User",
+      "roles": [
+        "*"
+      ],
+      "department": "IT"
+    }
+  }
+}

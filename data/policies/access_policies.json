@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-05-14T15:17:24.590482",
+  "data_sources": {
+    "HR_DOCS": {
+      "allowed_roles": [
+        "hr_admin",
+        "hr_viewer",
+        "executive"
+      ],
+      "description": "Employee records, handbook, org charts",
+      "sensitivity": "confidential"
+    },
+    "FINANCE_REPORTS": {
+      "allowed_roles": [
+        "finance_team",
+        "executive",
+        "auditor"
+      ],
+      "description": "P&L statements, budgets, forecasts",
+      "sensitivity": "restricted"
+    },
+    "SECURITY_AUDIT": {
+      "allowed_roles": [
+        "security_team",
+        "executive",
+        "auditor"
+      ],
+      "description": "Penetration test results, vulnerability reports",
+      "sensitivity": "confidential"
+    },
+    "PRODUCT_ROADMAP": {
+      "allowed_roles": [
+        "product_team",
+        "engineering",
+        "executive"
+      ],
+      "description": "Product plans, feature specs, release timelines",
+      "sensitivity": "restricted"
+    },
+    "EMPLOYEE_DATA": {
+      "allowed_roles": [
+        "hr_admin",
+        "executive"
+      ],
+      "description": "Salary data, performance reviews, disciplinary records",
+      "sensitivity": "highly_confidential"
+    },
+    "OPERATIONAL_DATA": {
+      "allowed_roles": [
+        "it_ops",
+        "engineering",
+        "security_team",
+        "executive"
+      ],
+      "description": "Infrastructure metrics, incidents, system alerts",
+      "sensitivity": "internal"
+    },
+    "PUBLIC_DOCS": {
+      "allowed_roles": [
+        "*"
+      ],
+      "description": "Employee handbook, public policies, onboarding docs",
+      "sensitivity": "public"
+    }
+  }
+}
